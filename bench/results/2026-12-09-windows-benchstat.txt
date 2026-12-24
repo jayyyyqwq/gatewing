@@ -1,0 +1,44 @@
+goos: windows
+goarch: amd64
+pkg: github.com/jayyyyqwq/gatewing/bench
+cpu: AMD Ryzen 7 7730U with Radeon Graphics         
+                               │ ./bench/results/2026-12-09-windows.txt │
+                               │                 sec/op                 │
+BalancerPick/round_robin/4-4                               13.16n ±  1%
+BalancerPick/p2c/4-4                                       95.42n ± 12%
+BalancerPick/hash/4-4                                      80.32n ± 10%
+BalancerPick/round_robin/32-4                              14.18n ± 12%
+BalancerPick/p2c/32-4                                      525.4n ± 21%
+BalancerPick/hash/32-4                                     368.9n ± 17%
+BalancerPick/round_robin/128-4                             14.72n ±  7%
+BalancerPick/p2c/128-4                                     1.316µ ± 16%
+BalancerPick/hash/128-4                                    1.353µ ± 26%
+geomean                                                    124.7n
+
+                               │ ./bench/results/2026-12-09-windows.txt │
+                               │                  B/op                  │
+BalancerPick/round_robin/4-4                               0.000 ± 0%
+BalancerPick/p2c/4-4                                       0.000 ± 0%
+BalancerPick/hash/4-4                                      0.000 ± 0%
+BalancerPick/round_robin/32-4                              0.000 ± 0%
+BalancerPick/p2c/32-4                                      0.000 ± 0%
+BalancerPick/hash/32-4                                     0.000 ± 0%
+BalancerPick/round_robin/128-4                             0.000 ± 0%
+BalancerPick/p2c/128-4                                     0.000 ± 0%
+BalancerPick/hash/128-4                                    0.000 ± 0%
+geomean                                                               ¹
+¹ summaries must be >0 to compute geomean
+
+                               │ ./bench/results/2026-12-09-windows.txt │
+                               │               allocs/op                │
+BalancerPick/round_robin/4-4                               0.000 ± 0%
+BalancerPick/p2c/4-4                                       0.000 ± 0%
+BalancerPick/hash/4-4                                      0.000 ± 0%
+BalancerPick/round_robin/32-4                              0.000 ± 0%
+BalancerPick/p2c/32-4                                      0.000 ± 0%
+BalancerPick/hash/32-4                                     0.000 ± 0%
+BalancerPick/round_robin/128-4                             0.000 ± 0%
+BalancerPick/p2c/128-4                                     0.000 ± 0%
+BalancerPick/hash/128-4                                    0.000 ± 0%
+geomean                                                               ¹
+¹ summaries must be >0 to compute geomean

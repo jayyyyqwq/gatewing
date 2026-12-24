@@ -1,0 +1,10 @@
+{
+  "listen": "127.0.0.1:8080",
+  "admin_listen": "127.0.0.1:9091",
+  "algorithm": "round_robin",
+  "backends": ["http://127.0.0.1:8081", "http://127.0.0.1:8082"],
+  "health": {"path": "/healthz", "interval": "500ms", "timeout": "200ms"},
+  "breaker": {"failures": 3, "open_for": "3s"},
+  "retry": {"max_attempts": 2},
+  "timeouts": {"request": "5s", "dial": "1s", "response_header": "2s"}
+}

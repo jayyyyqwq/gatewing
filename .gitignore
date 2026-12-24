@@ -1,0 +1,7 @@
+/bin/
+/dist/
+/gatewing.json
+*.exe
+*.test
+*.out
+.env

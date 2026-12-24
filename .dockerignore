@@ -1,0 +1,9 @@
+.git
+.github
+.env
+bin
+bench
+docs
+examples
+scripts
+gatewing.json
